@@ -1,7 +1,7 @@
 Open source Network Time Server, as used on Linux etc 
 
-* [website](http://www.ntp.org)
-* [reporting](mailto:security@ntp.org)
+* __Website__ <http://www.ntp.org>
+* __Reporting__ <mailto:security@ntp.org>
 
 ### CPE ###
 * `cpe:2.3:a:ntp:ntp:*:*:*:*:*:*:*:*`
