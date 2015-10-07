@@ -7,3 +7,6 @@ OpenSSL library for all things SSL and crypt
 * `cpe:2.3:a:openssl:openssl:*:*:*:*:*:*:*:*`
 
 ### Dependencies ###
+
+### Faults ###
+* [[CVE-2015-1973]]
