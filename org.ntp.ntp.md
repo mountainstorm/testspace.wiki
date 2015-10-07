@@ -3,6 +3,6 @@
 ### CPE ###
 * `cpe:2.3:a:ntp:ntp:*:*:*:*:*:*:*:*`
 
-### dependencies ###
+### Dependencies ###
 * [[org.openssl.openssl]]
 
