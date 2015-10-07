@@ -1,9 +1,9 @@
 ### Components ###
 ```markdown
-Open source Network Time Server, as used on Linux etc 
+description of the component, what it is etc
 
-* [website](http://www.ntp.org)
-* [reporting](mailto:security@ntp.org)
+* [website](http://www.website.com)
+* [reporting](mailto:security@website.com)
 
 ### CPE ###
 * `cpe:2.3:a:ntp:ntp:*:*:*:*:*:*:*:*`
