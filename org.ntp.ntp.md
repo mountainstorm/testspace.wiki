@@ -1,1 +1,6 @@
-[[org.openssl.openssl]]
+```json
+{
+    "dependencies": [
+        "org.openssl.openssl"
+    ]
+}
