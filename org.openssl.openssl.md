@@ -9,4 +9,4 @@ OpenSSL library for all things SSL and crypt
 ### Dependencies ###
 
 ### Faults ###
-* [[CVE-2015-1973]]
+* [[CVE-2015-1793]]
